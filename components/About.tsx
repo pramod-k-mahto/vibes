@@ -21,7 +21,7 @@ export default function About() {
           className="relative aspect-[4/5] w-full max-w-md"
         >
           <Image
-            src="https://images.unsplash.com/photo-1600334129128-685c5568a7e2?auto=format&fit=crop&w=900&q=80"
+            src="/heroimage.png"
             alt="Inside the Boon Vibes salon"
             fill
             sizes="(min-width: 768px) 420px, 90vw"

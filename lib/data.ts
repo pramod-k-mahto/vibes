@@ -79,7 +79,7 @@ export type GalleryImage = {
 // photos when available — keep `alt` accurate for accessibility/SEO.
 export const galleryImages: GalleryImage[] = [
   {
-    src: "https://images.unsplash.com/photo-1600334129128-685c5568a7e2?auto=format&fit=crop&w=900&q=80",
+    src: "/heroimage.png",
     alt: "Boon Vibes salon interior",
     size: "tall",
   },
@@ -99,13 +99,13 @@ export const galleryImages: GalleryImage[] = [
     size: "tall",
   },
   {
-    src: "https://images.unsplash.com/photo-1616394158624-cc2b04099cf9?auto=format&fit=crop&w=900&q=80",
+    src: "/gallry.png",
     alt: "Beauty and self-care details",
     size: "normal",
   },
   {
-    src: "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=900&q=80",
-    alt: "Warm, natural salon detail",
+    src: "/boon-vibes-logo.jpg",
+    alt: "heroimage",
     size: "normal",
   },
 ];

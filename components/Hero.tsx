@@ -82,11 +82,11 @@ export default function Hero() {
         >
           <div className="absolute -inset-4 rounded-[2.5rem] border border-copper/40" />
           <Image
-            src="https://images.unsplash.com/photo-1616394158624-cc2b04099cf9?auto=format&fit=crop&w=900&q=80"
-            alt="Boon Vibes beauty and wellness experience"
+            src="/heroimage.png"
+            alt="heroimage"
             fill
             priority
-            sizes="(min-width: 768px) 420px, 90vw"
+            sizes="(min-width: 798px) 470px, 100vw"
             className="rounded-[2rem] object-cover"
           />
         </motion.div>
