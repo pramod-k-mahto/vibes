@@ -80,13 +80,13 @@ export default function Hero() {
           transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
           className="relative mx-auto aspect-[4/5] w-full max-w-md"
         >
-          <div className="absolute -inset-4 rounded-[2.5rem] border border-copper/40" />
+          <div className="absolute -inset-4 rounded-[2.5rem] " />
           <Image
             src="/heroimage.png"
             alt="heroimage"
             fill
             priority
-            sizes="(min-width: 798px) 470px, 100vw"
+            sizes="(min-width: 898px) 570px, 110vw"
             className="rounded-[2rem] object-cover"
           />
         </motion.div>
